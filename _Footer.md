@@ -11,4 +11,7 @@ Lab 3-1:
 In order to open the admin command prompt you can look up command prompt in the start menu and then to the right you must select run as administrator. To clear the ARP cache you have to use the "arp -d command in the command prompt to clear the cache. you can filter out certain packets in Wireshark by typing in different phrases like ICP to look for that specific traffic.  
 
 Lab 3-2:
-Step1: Open the Cisco packet tracer. Step2: Drag and drop any series of the router from the bottom of the interface into the middle of the working area. Step 3: Click the Router ->select then Physical->select then WIC-IT->switch off the router.
+Step1: Open the Cisco packet tracer. Step2: Drag and drop any series of the router from the bottom of the interface into the middle of the working area. Step 3: Click the Router ->select then Physical->select then WIC-IT->switch off the router. To enter into administrative mode you must use a specific command in the command prompt in the packet tracer. To display information about the MAC address table, use the show mac-address-table command in privileged EXEC mode.
+
+Lab 4-1:
+I connected to the edge router through a wired connection through my workstation. The interface on the router was changed when we where doing the initial setup with customizing the address and editing the router information to my own preferences. 
