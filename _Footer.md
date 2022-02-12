@@ -6,3 +6,6 @@ To deploy a workstation you must select the end devices category and then drag i
 
 Lab 2-2:
 I found that the Wireshark ethernet interface was a good and easy to use interface to get the information I want. The filter I used the ICMP filter to find my pings. I found the mac address where the endpoint information is stored. To open the VM you must enter the username and password that you are provided. The only other command that I used was ipconfig.  
+
+Lab 3-1:
+In order to open the admin command prompt you can look up command prompt in the start menu and then to the right you must select run as administrator. To clear the ARP cache you have to use the "arp -d command in the command prompt to clear the cache. you can filter out certain packets in Wireshark by typing in different phrases like ICP to look for that specific traffic.  
