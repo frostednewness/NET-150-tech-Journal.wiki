@@ -15,3 +15,14 @@ Step1: Open the Cisco packet tracer. Step2: Drag and drop any series of the rout
 
 Lab 4-1:
 I connected to the edge router through a wired connection through my workstation. The interface on the router was changed when we where doing the initial setup with customizing the address and editing the router information to my own preferences. 
+
+Lab 5-1:
+To convert it you must first break up the ip4 into 8 digit units and then convert each 8 bit octet to its decimal equivalent. After doing this step you can then move onto converting to decimal. A host ID can be found simply by ANDing the IP address in binary form with its respective default subnet mask (in binary form). To create a subnet mask within an ip you must calculate broadcast addresses and you must also look at the useable range of subnet masks. 
+
+Lab 5-2:
+step 1:
+Calculate the Subnet Address.
+step 2:
+Find Host Range
+step 3:
+ Calculate the Total Number of Subnets and the host per sub net
