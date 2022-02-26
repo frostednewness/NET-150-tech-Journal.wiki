@@ -26,3 +26,8 @@ step 2:
 Find Host Range
 step 3:
  Calculate the Total Number of Subnets and the host per sub net
+
+To determine a broadcast address you must by calculating the bit compliment of the subnet mask, sometimes referred to as the reverse mask and then applying it with a bitwise. To find the range of useable ip addresses you must subtract two addresses from the total IP formula. Using the formula 2H-2 to calculate usable IPs.
+
+Lab 6-1: 
+If you must support X equal-sized subnets the amount of bits you would need for this subnet would be 27 bits for this purpose. 
