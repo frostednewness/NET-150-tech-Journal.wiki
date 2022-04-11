@@ -31,3 +31,18 @@ To determine a broadcast address you must by calculating the bit compliment of t
 
 Lab 6-1: 
 If you must support X equal-sized subnets the amount of bits you would need for this subnet would be 27 bits for this purpose. 
+
+Lab 9-2: 
+To enter a static route through the command-line interface you must enter the cli and then enter the command show route to reveal the static routes.
+
+Lab 10-1:
+In the global configuration mode, enter the router rip command to enable RIP. In the RIP configuration mode, change the version of the protocol to 2 by using the version 2 command. route advertising relies on network-specific routes because they are the lowest common denominator.  Use the bgp force-to-advertise command to set the route that you want to advertise to a router. During a simulation you can use filters to view PDU details the inbound or outbound. 
+
+Lab 10-2:
+You view the routes in a router's routing table by bringing up the table to examine it. 
+
+Lab 11-1: 
+To create a VLAN in packet tracer you must first use the CLI console and then use the config command to configure the switch to your specifications. Enters configuration mode. Step 2 switch(config)# interface type slot/port. Specifies an interface to configure. To enable trunk links, configure the ports on either end of the physical link with parallel sets of commands. To configure a switch port on one end of a trunk link. 
+
+Lab 11-2:
+If you are using a layer 2 switch the VLANs will not be able to communicate between each other, they will be totally separated, now if you want to enable communication between them, you need to use a layer 3 device in order to interconnect them in order to ping.
