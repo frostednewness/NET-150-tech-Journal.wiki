@@ -42,7 +42,7 @@ Lab 10-2:
 You view the routes in a router's routing table by bringing up the table to examine it. 
 
 Lab 11-1: 
-To create a VLAN in packet tracer you must first use the CLI console and then use the config command to configure the switch to your specifications. Enters configuration mode. Step 2 switch(config)# interface type slot/port. Specifies an interface to configure. To enable trunk links, configure the ports on either end of the physical link with parallel sets of commands. To configure a switch port on one end of a trunk link. 
+To create a VLAN in packet tracer you must first use the CLI console and then use the config command to configure the switch to your specifications. Enters configuration mode. Step 2 switch(config)# interface type slot/port. Specifies an interface to configure. To enable trunk links, configure the ports on either end of the physical link with parallel sets of commands. configure the ports on either end of the physical link with parallel sets of commands.
 
 Lab 11-2:
 If you are using a layer 2 switch the VLANs will not be able to communicate between each other, they will be totally separated, now if you want to enable communication between them, you need to use a layer 3 device in order to interconnect them in order to ping.
