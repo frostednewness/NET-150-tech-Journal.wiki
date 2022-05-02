@@ -36,7 +36,7 @@ Lab 9-2:
 To enter a static route through the command-line interface you must enter the cli and then enter the command show route to reveal the static routes.
 
 Lab 10-1:
-In the global configuration mode, enter the router rip command to enable RIP. In the RIP configuration mode, change the version of the protocol to 2 by using the version 2 command. route advertising relies on network-specific routes because they are the lowest common denominator.  Use the bgp force-to-advertise command to set the route that you want to advertise to a router. During a simulation you can use filters to view PDU details the inbound or outbound. 
+In the global configuration mode, enter the router rip command to enable RIP. In the RIP configuration mode, change the version of the protocol to 2 by using the version 2 command. route advertising relies on network-specific routes because they are the lowest common denominator.  Use the bgp force-to-advertise command to set the route that you want to advertise to a router. During a simulation you can use filters to view PDU details the inbound or outbound. I found this to be a very useful tool when looking at where the information is traveling. Certain routes should be advertised to make sure that the rip protocol is effective. These would be a distance vector routing protocol. 
 
 Lab 10-2:
 You view the routes in a router's routing table by bringing up the table to examine it. 
